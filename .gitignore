@@ -12,3 +12,8 @@ outputs/*.png
 # Local sample images
 data/*
 !data/.gitkeep
+# Trained model checkpoints
+outputs/*.pth
+
+# Generated Grad-CAM visualizations
+outputs/gradcam/
